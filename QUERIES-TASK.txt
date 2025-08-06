@@ -1,0 +1,121 @@
+------1ST QUERY----------------------------------------------------
+
+CREATE TABLE Building_Name_CSE ( student_id INT, name VARCHAR(100), email VARCHAR(100), course VARCHAR(50), roll_no INT, building_no INT, age INT, gender VARCHAR(10), section VARCHAR(2) );
+INSERT INTO Building_Name_CSE  (student_id, name, email, course, roll_no, building_no, age, gender, section)
+VALUES
+(1, 'Ganesh', 'ganeshcse1@gmail.com', 'CSE', 1, 1, 25, 'Male', 'A'),
+(2, 'Venkatesh', 'venkatesh2@gmail.com', 'CSE', 2, 1, 24, 'Male', 'A'),
+(3, 'Sindhu', 'sindhucse3@gmail.com', 'CSE', 3, 1, 23, 'Female', 'A'),
+(4, 'Rahul', 'rahulcse4@gmail.com', 'CSE', 4, 1, 24, 'Male', 'A'),
+(5, 'Priya', 'priyacse5@gmail.com', 'CSE', 5, 1, 22, 'Female', 'A'),
+(6, 'Arjun', 'arjuncse6@gmail.com', 'CSE', 6, 1, 25, 'Male', 'B'),
+(7, 'Neha', 'nehacse7@gmail.com', 'CSE', 7, 1, 21, 'Female', 'B'),
+(8, 'Raj', 'rajcse8@gmail.com', 'CSE', 8, 1, 23, 'Male', 'B'),
+(9, 'Anusha', 'anushacse9@gmail.com', 'CSE', 9, 1, 22, 'Female', 'B'),
+(10, 'Kiran', 'kirancse10@gmail.com', 'CSE', 10, 1, 24, 'Male', 'B');
+
+SELECT * FROM Building_Name_CSE WHERE name = 'Priya';
+SELECT building_no, name FROM Building_Name_CSE WHERE name = 'Kiran';
+
+SELECT * FROM Building_Name_CSE WHERE gender = 'Male';
+
+
+
+--------2ND QUERY-----------------------------------------
+
+CREATE TABLE Building_Name_ECE (
+    student_id INT,
+    name VARCHAR(100),
+    email VARCHAR(100),
+    course VARCHAR(50),
+    roll_no INT,
+    building_no INT,
+    age INT,
+    gender VARCHAR(10),
+    section VARCHAR(2)
+);
+
+INSERT INTO Building_Name_ECE  
+(student_id, name, email, course, roll_no, building_no, age, gender, section)
+VALUES
+(11, 'Bhargav', 'bhargavece11@gmail.com', 'ECE', 11, 2, 23, 'Male', 'A'),
+(12, 'Harsha', 'harshaece12@gmail.com', 'ECE', 12, 2, 22, 'Male', 'A'),
+(13, 'Lavanya', 'lavanyaece13@gmail.com', 'ECE', 13, 2, 21, 'Female', 'A'),
+(14, 'Deepak', 'deepakece14@gmail.com', 'ECE', 14, 2, 24, 'Male', 'A'),
+(15, 'Kavya', 'kavyaece15@gmail.com', 'ECE', 15, 2, 22, 'Female', 'A'),
+(16, 'Tarun', 'tarunece16@gmail.com', 'ECE', 16, 2, 23, 'Male', 'B'),
+(17, 'Divya', 'divyaece17@gmail.com', 'ECE', 17, 2, 21, 'Female', 'B'),
+(18, 'Sagar', 'sagarece18@gmail.com', 'ECE', 18, 2, 24, 'Male', 'B'),
+(19, 'Meghana', 'meghanaece19@gmail.com', 'ECE', 19, 2, 22, 'Female', 'B'),
+(20, 'Nikhil', 'nikhilece20@gmail.com', 'ECE', 20, 2, 25, 'Male', 'B');
+
+
+
+SELECT * FROM Building_Name_ECE WHERE name = 'Divya';
+SELECT building_no, name FROM Building_Name_ECE WHERE name = 'Divya';
+
+
+
+---------3RD QUERY---------------------------------------------
+
+
+CREATE TABLE Building_Name_EEE (
+    student_id INT,
+    name VARCHAR(100),
+    email VARCHAR(100),
+    course VARCHAR(50),
+    roll_no INT,
+    building_no INT,
+    age INT,
+    gender VARCHAR(10),
+    section VARCHAR(2)
+);
+
+INSERT INTO Building_Name_EEE  
+(student_id, name, email, course, roll_no, building_no, age, gender, section)
+VALUES
+(21, 'Ravi', 'ravieee21@gmail.com', 'EEE', 21, 3, 24, 'Male', 'A'),
+(22, 'Swathi', 'swathieee22@gmail.com', 'EEE', 22, 3, 22, 'Female', 'A'),
+(23, 'Karthik', 'karthikeee23@gmail.com', 'EEE', 23, 3, 23, 'Male', 'A'),
+(24, 'Sneha', 'snehaeee24@gmail.com', 'EEE', 24, 3, 21, 'Female', 'A'),
+(25, 'Manoj', 'manojeee25@gmail.com', 'EEE', 25, 3, 25, 'Male', 'A'),
+(26, 'Pooja', 'poojaeee26@gmail.com', 'EEE', 26, 3, 22, 'Female', 'B'),
+(27, 'Ramesh', 'ramesheee27@gmail.com', 'EEE', 27, 3, 23, 'Male', 'B'),
+(28, 'Anjali', 'anjalieee28@gmail.com', 'EEE', 28, 3, 21, 'Female', 'B'),
+(29, 'Vikas', 'vikaseee29@gmail.com', 'EEE', 29, 3, 24, 'Male', 'B'),
+(30, 'Sandhya', 'sandhyaeee30@gmail.com', 'EEE', 30, 3, 22, 'Female', 'B');
+
+SELECT * FROM Building_Name_EEE WHERE name = 'Pooja';
+SELECT building_no, name,course,gender FROM Building_Name_EEE WHERE name = 'Pooja';
+
+
+--------4TH QUERY------------------------------------
+
+CREATE TABLE Building_Name_IT (
+    student_id INT,
+    name VARCHAR(100),
+    email VARCHAR(100),
+    course VARCHAR(50),
+    roll_no INT,
+    building_no INT,
+    age INT,
+    gender VARCHAR(10),
+    section VARCHAR(2)
+);
+
+INSERT INTO Building_Name_IT  
+(student_id, name, email, course, roll_no, building_no, age, gender, section)
+VALUES
+(31, 'Akhil', 'akhilit31@gmail.com', 'IT', 31, 4, 24, 'Male', 'A'),
+(32, 'Deepika', 'deepikait32@gmail.com', 'IT', 32, 4, 22, 'Female', 'A'),
+(33, 'Naveen', 'naveeneeeit@gmail.com', 'IT', 33, 4, 23, 'Male', 'A'),
+(34, 'Srilakshmi', 'srilakshmiit34@gmail.com', 'IT', 4, 3, 21, 'Female', 'A'),
+(35, 'Rajesh', 'rajesheeit35@gmail.com', 'IT', 35, 4, 25, 'Male', 'A'),
+(36, 'Haritha', 'harithait36@gmail.com', 'IT', 36, 4, 22, 'Female', 'B'),
+(37, 'Mahesh', 'mahesheit37@gmail.com', 'IT', 37, 4, 23, 'Male', 'B'),
+(38, 'Divya', 'divyait38@gmail.com', 'IT', 38, 4, 21, 'Female', 'B'),
+(39, 'Sandeep', 'sandeepit39@gmail.com', 'IT', 39, 4, 24, 'Male', 'B'),
+(40, 'Lavanya', 'lavanyait40@gmail.com', 'IT', 40, 4, 22, 'Female', 'B');
+
+SELECT * FROM Building_Name_IT WHERE name = 'Rajesh';
+SELECT building_no, name,course,gender FROM Building_Name_IT WHERE gender = 'Male';
